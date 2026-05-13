@@ -1,1 +1,6 @@
 fastapi[all]
+fastapi
+uvicorn
+pydantic
+gradio_client
+python-dotenv
